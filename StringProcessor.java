@@ -1,3 +1,5 @@
+//Мої варіанти завдань 2 лабораторної - 2, 5
+
 import java.util.Arrays;
 import java.util.Comparator;
 
@@ -58,4 +60,5 @@ public class StringProcessor {
             System.err.println("Виникла помилка: " + e.getMessage());
         }
     }
+
 }
